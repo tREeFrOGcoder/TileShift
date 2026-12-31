@@ -1,0 +1,33 @@
+# Build outputs
+build/
+dist/
+*.o
+*.dSYM/
+
+# macOS / Xcode
+.DS_Store
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+xcuserdata/
+.swiftpm/
+.build/
+
+# Temporary verification artifacts
+*.png
+*.log
+
+# Local photos, screen recordings and system diagnostics
+*.jpg
+*.jpeg
+*.heic
+*.tiff
+*.dng
+*.arw
+*.mov
+*.mp4
+*.ips
+*.spx
+*.logarchive/
+*.trace/
+*.plist.bak*
+__pycache__/
